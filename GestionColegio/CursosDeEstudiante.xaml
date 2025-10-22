@@ -1,0 +1,18 @@
+﻿<Window x:Class="GestionColegio.CursosDeEstudiante"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Cursos de un Estudiante" Height="350" Width="350">
+
+    <Grid>
+        <StackPanel Margin="20">
+            <TextBlock Text="Selecciona un Estudiante" FontWeight="Bold" FontSize="16" Margin="0,0,0,10"/>
+            <ComboBox Name="cmbEstudiantes" Width="280" SelectionChanged="CmbEstudiantes_SelectionChanged"/>
+
+            <TextBlock Text="Cursos Matriculados" FontWeight="Bold" FontSize="14" Margin="0,10,0,5"/>
+            <ListBox Name="lstCursos" Height="120" Width="280"/>
+
+            <!-- Botón de cerrar con margen adicional -->
+            <Button Content="Cerrar" Click="BtnCerrar_Click" Width="150" Margin="10,20,10,10" HorizontalAlignment="Center"/>
+        </StackPanel>
+    </Grid>
+</Window>

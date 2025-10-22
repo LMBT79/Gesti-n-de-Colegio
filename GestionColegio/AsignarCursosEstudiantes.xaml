@@ -1,0 +1,19 @@
+﻿<Window x:Class="GestionColegio.AsignarCursosEstudiantes"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Asignar Cursos a Estudiantes" Height="500" Width="400">
+
+    <Grid>
+        <StackPanel Margin="20">
+
+            <TextBlock Text="Selecciona Estudiantes" FontWeight="Bold"/>
+            <ListBox Name="lstEstudiantes" Height="100" Width="300" SelectionMode="Multiple"/>
+
+            <TextBlock Text="Selecciona Cursos" FontWeight="Bold" Margin="0,10,0,0"/>
+            <ListBox Name="lstCursos" Height="100" Width="300" SelectionMode="Multiple"/>
+
+            <Button Content="Asignar Cursos" Width="300" Margin="10,20,0,0" Click="BtnAsignarCursos_Click"/>
+
+        </StackPanel>
+    </Grid>
+</Window>

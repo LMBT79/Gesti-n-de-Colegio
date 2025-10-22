@@ -1,0 +1,20 @@
+﻿GestionColegio
+
+
+winexe
+C#
+.cs
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\
+GestionColegio
+none
+false
+TRACE;DEBUG;NET;NET8_0;NETCOREAPP
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\App.xaml
+20-670031576
+
+272114198552
+2122083913018
+ActualizarEstudiante.xaml;AsignarCursosEstudiantes.xaml;CursosDeEstudiante.xaml;EliminarCurso.xaml;EstudiantesEnCurso.xaml;EstudiantesPorCurso.xaml;EstudiantesSegundoCurso.xaml;EstudiantesSinMatricula.xaml;InsertarCurso.xaml;InsertarEstudiante.xaml;InsertarEstudianteCursoMatriculacion.xaml;InsertarMatriculacion.xaml;InsertarMatriculacionNuevoCurso.xaml;InsertarVariosCursos.xaml;InsertarVariosEstudiantes.xaml;MainWindow.xaml;Mayores18.xaml;ModificarMatriculacion.xaml;TotalEstudiantes.xaml;TotalMayores18.xaml;
+
+False
+

@@ -1,0 +1,17 @@
+﻿<Window x:Class="GestionColegio.EliminarCurso"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Eliminar Curso" Height="250" Width="350">
+
+    <Grid>
+        <StackPanel Margin="20">
+            <TextBlock Text="Selecciona un Curso" FontWeight="Bold" FontSize="16" Margin="0,0,0,10"/>
+            <ComboBox Name="cmbCursos" Width="280"/>
+
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="10">
+                <Button Content="Eliminar" Click="BtnEliminar_Click" Width="120" Margin="5"/>
+                <Button Content="Cerrar" Click="BtnCerrar_Click" Width="120" Margin="5"/>
+            </StackPanel>
+        </StackPanel>
+    </Grid>
+</Window>

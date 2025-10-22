@@ -1,0 +1,23 @@
+﻿<Window x:Class="GestionColegio.ModificarMatriculacion"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Modificar Matriculación" Height="350" Width="400">
+
+    <Grid>
+        <StackPanel Margin="20">
+            <TextBlock Text="Selecciona una Matriculación" FontWeight="Bold" FontSize="16" Margin="0,0,0,10"/>
+            <ComboBox Name="cmbMatriculaciones" Width="280" SelectionChanged="CmbMatriculaciones_SelectionChanged"/>
+
+            <TextBlock Text="Selecciona un Nuevo Estudiante:"/>
+            <ComboBox Name="cmbEstudiantes" Width="280"/>
+
+            <TextBlock Text="Selecciona un Nuevo Curso:"/>
+            <ComboBox Name="cmbCursos" Width="280"/>
+
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="10">
+                <Button Content="Modificar" Click="BtnModificar_Click" Width="120" Margin="5"/>
+                <Button Content="Cerrar" Click="BtnCerrar_Click" Width="120" Margin="5"/>
+            </StackPanel>
+        </StackPanel>
+    </Grid>
+</Window>

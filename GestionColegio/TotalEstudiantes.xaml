@@ -1,0 +1,16 @@
+﻿<Window x:Class="GestionColegio.TotalEstudiantes"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Total de Estudiantes" Height="200" Width="300">
+
+    <Grid>
+        <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center">
+
+            <TextBlock Text="Total de Estudiantes" FontSize="16" FontWeight="Bold" Margin="0,0,0,10"/>
+            <TextBlock Name="txtTotalEstudiantes" FontSize="14"/>
+
+            <Button Content="Cerrar" Click="BtnCerrar_Click" Width="150"/>
+
+        </StackPanel>
+    </Grid>
+</Window>

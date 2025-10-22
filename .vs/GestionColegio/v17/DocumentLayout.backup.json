@@ -1,0 +1,60 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\lmbto\\OneDrive\\Escritorio\\2\u00BA DAM\\Acceso a Datos\\GestionColegio\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FEE482A4-1F24-41E1-8184-97BE439D525A}|GestionColegio\\GestionColegio.csproj|c:\\users\\lmbto\\onedrive\\escritorio\\2\u00BA dam\\acceso a datos\\gestioncolegio\\gestioncolegio\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEE482A4-1F24-41E1-8184-97BE439D525A}|GestionColegio\\GestionColegio.csproj|solutionrelative:gestioncolegio\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEE482A4-1F24-41E1-8184-97BE439D525A}|GestionColegio\\GestionColegio.csproj|c:\\users\\lmbto\\onedrive\\escritorio\\2\u00BA dam\\acceso a datos\\gestioncolegio\\gestioncolegio\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FEE482A4-1F24-41E1-8184-97BE439D525A}|GestionColegio\\GestionColegio.csproj|solutionrelative:gestioncolegio\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\lmbto\\OneDrive\\Escritorio\\2\u00BA DAM\\Acceso a Datos\\GestionColegio\\GestionColegio\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "GestionColegio\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\lmbto\\OneDrive\\Escritorio\\2\u00BA DAM\\Acceso a Datos\\GestionColegio\\GestionColegio\\MainWindow.xaml.cs",
+              "RelativeToolTip": "GestionColegio\\MainWindow.xaml.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAswBwAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-17T14:49:43.589Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\lmbto\\OneDrive\\Escritorio\\2\u00BA DAM\\Acceso a Datos\\GestionColegio\\GestionColegio\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "GestionColegio\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\lmbto\\OneDrive\\Escritorio\\2\u00BA DAM\\Acceso a Datos\\GestionColegio\\GestionColegio\\MainWindow.xaml",
+              "RelativeToolTip": "GestionColegio\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-02-17T14:49:36.492Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

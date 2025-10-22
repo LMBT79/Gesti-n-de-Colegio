@@ -1,0 +1,39 @@
+﻿<Window x:Class="GestionColegio.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Gestión Colegio" Height="600" Width="400">
+
+    <Grid>
+        <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center">
+
+            <TextBlock Text="Gestión del Colegio" FontSize="18" FontWeight="Bold" 
+                       HorizontalAlignment="Center" Margin="0,0,0,20"/>
+
+            <!-- Botones de Inserción -->
+            <Button Content="1. Insertar Estudiante" Click="BtnInsertarEstudiante_Click" Width="250" Margin="5"/>
+            <Button Content="2. Insertar Curso" Click="BtnInsertarCurso_Click" Width="250" Margin="5"/>
+            <Button Content="3. Insertar Matriculación" Click="BtnInsertarMatriculacion_Click" Width="250" Margin="5"/>
+            <Button Content="4. Matricular Estudiante en Nuevo Curso" Click="BtnMatriculacionNuevoCurso_Click" Width="250" Margin="5"/>
+            <Button Content="5. Insertar Estudiante, Curso y Matricular" Click="BtnInsertarEstCursoMat_Click" Width="250" Margin="5"/>
+            <Button Content="6. Insertar 5 Estudiantes" Click="BtnInsertarVariosEstudiantes_Click" Width="250" Margin="5"/>
+            <Button Content="7. Insertar 7 Cursos" Click="BtnInsertarVariosCursos_Click" Width="250" Margin="5"/>
+            <Button Content="8. Asignar Cursos a Estudiantes" Click="BtnAsignarCursosEstudiantes_Click" Width="250" Margin="5"/>
+
+            <!-- Botones de Consultas -->
+            <Button Content="9. Total Estudiantes" Click="BtnTotalEstudiantes_Click" Width="250" Margin="5"/>
+            <Button Content="10. Estudiantes Mayores de 18" Click="BtnMayores18_Click" Width="250" Margin="5"/>
+            <Button Content="11. Total Estudiantes Mayores de 18" Click="BtnTotalMayores18_Click" Width="250" Margin="5"/>
+            <Button Content="12. Estudiantes sin Matriculación" Click="BtnEstudiantesSinMatricula_Click" Width="250" Margin="5"/>
+            <Button Content="13. Estudiantes en Segundo Curso" Click="BtnEstudiantesSegundoCurso_Click" Width="250" Margin="5"/>
+            <Button Content="14. Cursos de un Estudiante" Click="BtnCursosDeEstudiante_Click" Width="250" Margin="5"/>
+            <Button Content="15. Número de Estudiantes por Curso" Click="BtnEstudiantesPorCurso_Click" Width="250" Margin="5"/>
+            <Button Content="16. Estudiantes en un Curso" Click="BtnEstudiantesEnCurso_Click" Width="250" Margin="5"/>
+
+            <!-- Botones de Modificación y Eliminación -->
+            <Button Content="17. Actualizar Estudiante" Click="BtnActualizarEstudiante_Click" Width="250" Margin="5"/>
+            <Button Content="18. Eliminar Curso" Click="BtnEliminarCurso_Click" Width="250" Margin="5"/>
+            <Button Content="19. Modificar Matriculación" Click="BtnModificarMatriculacion_Click" Width="250" Margin="5"/>
+
+        </StackPanel>
+    </Grid>
+</Window>

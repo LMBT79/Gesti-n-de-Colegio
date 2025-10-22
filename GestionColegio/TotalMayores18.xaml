@@ -1,0 +1,17 @@
+﻿<Window x:Class="GestionColegio.TotalMayores18"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Total de Estudiantes Mayores de 18" Height="200" Width="300">
+
+    <Grid>
+        <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center">
+
+            <TextBlock Text="Total de Estudiantes Mayores de 18" FontSize="16" FontWeight="Bold" 
+                       Margin="0,0,0,10"/>
+            <TextBlock Name="txtTotalMayores18" FontSize="14"/>
+
+            <Button Content="Cerrar" Click="BtnCerrar_Click" Width="150" Margin="10"/>
+
+        </StackPanel>
+    </Grid>
+</Window>

@@ -1,0 +1,25 @@
+﻿<Window x:Class="GestionColegio.InsertarVariosCursos"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Insertar 7 Cursos" Height="500" Width="350">
+
+    <Grid>
+        <StackPanel Margin="20">
+
+            <TextBlock Text="Inserción de 7 Cursos" FontWeight="Bold" FontSize="16" Margin="0,0,0,10"/>
+
+            <TextBlock Text="Datos de los Cursos:" FontWeight="Bold"/>
+            <ListBox Name="lstCursos" Height="150" Width="250"/>
+
+            <TextBlock Text="Nombre del Curso:"/>
+            <TextBox Name="txtNombreCurso" Width="250"/>
+
+            <TextBlock Text="Descripción:"/>
+            <TextBox Name="txtDescripcionCurso" Width="250"/>
+
+            <Button Content="Agregar a la Lista" Width="250" Margin="10,5,0,0" Click="BtnAgregarLista_Click"/>
+            <Button Content="Insertar Todos" Width="250" Margin="10,5,0,0" Click="BtnInsertarTodos_Click"/>
+
+        </StackPanel>
+    </Grid>
+</Window>

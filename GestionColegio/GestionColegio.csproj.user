@@ -1,0 +1,130 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup />
+  <ItemGroup>
+    <ApplicationDefinition Update="App.xaml">
+      <SubType>Designer</SubType>
+    </ApplicationDefinition>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Update="ActualizarEstudiante.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="AsignarCursosEstudiantes.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="CursosDeEstudiante.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="EliminarCurso.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="EstudiantesEnCurso.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="EstudiantesPorCurso.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="EstudiantesSegundoCurso.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="EstudiantesSinMatricula.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="InsertarCurso.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="InsertarEstudiante.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="InsertarEstudianteCursoMatriculacion.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="InsertarMatriculacion.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="InsertarMatriculacionNuevoCurso.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="InsertarVariosCursos.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="InsertarVariosEstudiantes.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="Mayores18.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="ModificarMatriculacion.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="TotalEstudiantes.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="TotalMayores18.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <Page Update="ActualizarEstudiante.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="AsignarCursosEstudiantes.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="CursosDeEstudiante.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="EliminarCurso.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="EstudiantesEnCurso.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="EstudiantesPorCurso.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="EstudiantesSegundoCurso.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="EstudiantesSinMatricula.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="InsertarCurso.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="InsertarEstudiante.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="InsertarEstudianteCursoMatriculacion.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="InsertarMatriculacion.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="InsertarMatriculacionNuevoCurso.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="InsertarVariosCursos.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="InsertarVariosEstudiantes.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="MainWindow.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="Mayores18.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="ModificarMatriculacion.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="TotalEstudiantes.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="TotalMayores18.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,282 @@
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\GestionColegio.exe
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\GestionColegio.dll.config
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\GestionColegio.deps.json
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\GestionColegio.runtimeconfig.json
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\GestionColegio.dll
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\GestionColegio.pdb
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\Humanizer.dll
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.dll
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.dll
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyModel.dll
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.dll
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\Mono.TextTemplating.dll
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\MySqlConnector.dll
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\Pomelo.EntityFrameworkCore.MySql.dll
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\System.Composition.AttributedModel.dll
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\System.Composition.Convention.dll
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\System.Composition.Hosting.dll
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\System.Composition.Runtime.dll
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\System.Composition.TypedParts.dll
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\GestionColegio.csproj.AssemblyReference.cache
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\GestionColegio_MarkupCompile.cache
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\GestionColegio.g.resources
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\GestionColegio.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\GestionColegio.AssemblyInfoInputs.cache
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\GestionColegio.AssemblyInfo.cs
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\GestionColegio.csproj.CoreCompileInputs.cache
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\GestionC.95970B17.Up2Date
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\GestionColegio.dll
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\refint\GestionColegio.dll
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\GestionColegio.pdb
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\GestionColegio.genruntimeconfig.cache
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\ref\GestionColegio.dll
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\InsertarCurso.g.cs
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\InsertarEstudiante.g.cs
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\InsertarMatriculacion.g.cs
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\InsertarCurso.baml
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\InsertarEstudiante.baml
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\InsertarMatriculacion.baml
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\ActualizarEstudiante.g.cs
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\EliminarCurso.g.cs
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\Mayores18.g.cs
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\TotalEstudiantes.g.cs
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\ActualizarEstudiante.baml
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\EliminarCurso.baml
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\Mayores18.baml
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\TotalEstudiantes.baml
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\InsertarMatriculacionNuevoCurso.baml
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\InsertarMatriculacionNuevoCurso.g.cs
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\InsertarEstudianteCursoMatriculacion.baml
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\InsertarEstudianteCursoMatriculacion.g.cs
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\InsertarVariosEstudiantes.baml
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\InsertarVariosEstudiantes.g.cs
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\InsertarVariosCursos.baml
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\InsertarVariosCursos.g.cs
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\AsignarCursosEstudiantes.baml
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\AsignarCursosEstudiantes.g.cs
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\TotalMayores18.baml
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\TotalMayores18.g.cs
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\EstudiantesSinMatricula.baml
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\EstudiantesSinMatricula.g.cs
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\EstudiantesSegundoCurso.baml
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\EstudiantesSegundoCurso.g.cs
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\CursosDeEstudiante.baml
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\CursosDeEstudiante.g.cs
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\EstudiantesPorCurso.baml
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\EstudiantesPorCurso.g.cs
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\EstudiantesEnCurso.baml
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\EstudiantesEnCurso.g.cs
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\ModificarMatriculacion.baml
+C:\Users\lmbto\OneDrive\Escritorio\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\ModificarMatriculacion.g.cs
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\GestionColegio.exe
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\GestionColegio.dll.config
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\GestionColegio.deps.json
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\GestionColegio.runtimeconfig.json
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\GestionColegio.dll
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\GestionColegio.pdb
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\Humanizer.dll
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.dll
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.dll
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyModel.dll
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.dll
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\Mono.TextTemplating.dll
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\MySqlConnector.dll
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\Pomelo.EntityFrameworkCore.MySql.dll
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\System.Composition.AttributedModel.dll
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\System.Composition.Convention.dll
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\System.Composition.Hosting.dll
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\System.Composition.Runtime.dll
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\System.Composition.TypedParts.dll
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\GestionColegio.csproj.AssemblyReference.cache
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\ActualizarEstudiante.baml
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\AsignarCursosEstudiantes.baml
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\CursosDeEstudiante.baml
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\EliminarCurso.baml
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\EstudiantesEnCurso.baml
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\EstudiantesPorCurso.baml
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\EstudiantesSegundoCurso.baml
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\EstudiantesSinMatricula.baml
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\InsertarCurso.baml
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\InsertarEstudiante.baml
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\InsertarEstudianteCursoMatriculacion.baml
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\InsertarMatriculacion.baml
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\InsertarMatriculacionNuevoCurso.baml
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\InsertarVariosCursos.baml
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\InsertarVariosEstudiantes.baml
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\Mayores18.baml
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\ModificarMatriculacion.baml
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\TotalEstudiantes.baml
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\TotalMayores18.baml
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\ActualizarEstudiante.g.cs
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\AsignarCursosEstudiantes.g.cs
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\CursosDeEstudiante.g.cs
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\EliminarCurso.g.cs
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\EstudiantesEnCurso.g.cs
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\EstudiantesPorCurso.g.cs
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\EstudiantesSegundoCurso.g.cs
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\EstudiantesSinMatricula.g.cs
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\InsertarCurso.g.cs
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\InsertarEstudiante.g.cs
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\InsertarEstudianteCursoMatriculacion.g.cs
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\InsertarMatriculacion.g.cs
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\InsertarMatriculacionNuevoCurso.g.cs
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\InsertarVariosCursos.g.cs
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\InsertarVariosEstudiantes.g.cs
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\Mayores18.g.cs
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\ModificarMatriculacion.g.cs
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\TotalEstudiantes.g.cs
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\TotalMayores18.g.cs
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\GestionColegio_MarkupCompile.cache
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\GestionColegio.g.resources
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\GestionColegio.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\GestionColegio.AssemblyInfoInputs.cache
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\GestionColegio.AssemblyInfo.cs
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\GestionColegio.csproj.CoreCompileInputs.cache
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\GestionC.95970B17.Up2Date
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\GestionColegio.dll
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\refint\GestionColegio.dll
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\GestionColegio.pdb
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\GestionColegio.genruntimeconfig.cache
+C:\Users\lmbto\OneDrive\Escritorio\2º DAM\Acceso a Datos\GestionColegio\GestionColegio\obj\Debug\net8.0-windows\ref\GestionColegio.dll

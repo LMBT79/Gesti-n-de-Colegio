@@ -1,0 +1,17 @@
+﻿<Window x:Class="GestionColegio.EstudiantesSegundoCurso"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Estudiantes en el Segundo Curso" Height="200" Width="350">
+
+    <Grid>
+        <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center">
+
+            <TextBlock Text="Total de Estudiantes en el Segundo Curso" FontSize="16" FontWeight="Bold" 
+                       Margin="0,0,0,10"/>
+            <TextBlock Name="txtEstudiantesSegundoCurso" FontSize="14"/>
+
+            <Button Content="Cerrar" Click="BtnCerrar_Click" Width="150" Margin="10"/>
+
+        </StackPanel>
+    </Grid>
+</Window>

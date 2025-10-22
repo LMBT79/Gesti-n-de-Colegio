@@ -1,0 +1,26 @@
+﻿<Window x:Class="GestionColegio.ActualizarEstudiante"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Actualizar Estudiante" Height="300" Width="350">
+
+    <Grid>
+        <StackPanel Margin="20">
+            <TextBlock Text="Selecciona un Estudiante" FontWeight="Bold" FontSize="16" Margin="0,0,0,10"/>
+            <ComboBox Name="cmbEstudiantes" Width="280" SelectionChanged="CmbEstudiantes_SelectionChanged"/>
+
+            <TextBlock Text="Nombre:"/>
+            <TextBox Name="txtNombre" Width="280"/>
+
+            <TextBlock Text="Apellido:"/>
+            <TextBox Name="txtApellido" Width="280"/>
+
+            <TextBlock Text="Edad:"/>
+            <TextBox Name="txtEdad" Width="280"/>
+
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="10">
+                <Button Content="Actualizar" Click="BtnActualizar_Click" Width="120" Margin="5"/>
+                <Button Content="Cerrar" Click="BtnCerrar_Click" Width="120" Margin="5"/>
+            </StackPanel>
+        </StackPanel>
+    </Grid>
+</Window>

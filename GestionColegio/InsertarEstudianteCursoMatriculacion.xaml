@@ -1,0 +1,28 @@
+﻿<Window x:Class="GestionColegio.InsertarEstudianteCursoMatriculacion"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Insertar Estudiante, Curso y Matriculación" Height="400" Width="350">
+
+    <Grid>
+        <StackPanel Margin="20">
+            <TextBlock Text="Datos del Estudiante" FontWeight="Bold"/>
+            <TextBlock Text="Nombre:"/>
+            <TextBox Name="txtNombreEstudiante" Width="250"/>
+
+            <TextBlock Text="Apellido:"/>
+            <TextBox Name="txtApellidoEstudiante" Width="250"/>
+
+            <TextBlock Text="Edad:"/>
+            <TextBox Name="txtEdadEstudiante" Width="250"/>
+
+            <TextBlock Text="Datos del Curso" FontWeight="Bold" Margin="10,10,0,0"/>
+            <TextBlock Text="Nombre del Curso:"/>
+            <TextBox Name="txtNombreCurso" Width="250"/>
+
+            <TextBlock Text="Descripción:"/>
+            <TextBox Name="txtDescripcionCurso" Width="250"/>
+
+            <Button Content="Insertar y Matricular" Width="250" Margin="10,20,0,0" Click="BtnInsertarMatricular_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>
